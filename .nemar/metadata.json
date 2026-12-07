@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Rosanna Maria Viglialoro": {},
+    "Antonia Centrone": {},
+    "Lorenza Mattei": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.29371769.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-025-06209-9",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001357",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001357",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Dataset on gait analysis of parkinsonian subjects: effect of Nordic walking",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "63.18 MB (141 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Surface electromyography recordings from 24 patients with Parkinson's disease (Hoehn & Yahr stages 1-3) during barefoot 6-meter level walking, collected before and after a 12-week rehabilitation program. The Study Group completed Nordic Walking and the Control Group completed Adapted Physical Activity. The dataset provides raw 16-channel bilateral EMG from lower-limb and trunk muscles, converted to BIDS-EMG from a figshare release.",
+  "methods_description": "Unfiltered continuous 16-channel bilateral wireless surface EMG was recorded with a Cometa system at 2,000 Hz (50 Hz power line frequency) from the lumbar erector spinae, external oblique, gluteus medius, rectus femoris, biceps femoris, tibialis anterior, lateral gastrocnemius and soleus. Patients walked barefoot along a 6-meter straight path while ON antiparkinsonian medication, with up to 3 trials per session before and after the intervention. Disconnected probes were marked as bad channels.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "Gait",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+    },
+    {
+      "term": "Nordic walking"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "rehabilitation"
+    }
+  ],
+  "source_hash": "8e149e7e6c3e8040743cd761e556fb09569b66de29d90aef6713beef6008375a"
+}
