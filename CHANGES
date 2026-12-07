@@ -1,0 +1,2 @@
+1.0.0 2026-12-07
+  - Initial BIDS-EMG 24-bit BDF conversion of all raw 2,000 Hz 16-channel bilateral Cometa wireless sEMG walking trials across all 24 patients with Parkinson's disease (pre- and post-intervention) from Figshare dataset 29371769 (v1).

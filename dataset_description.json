@@ -1,0 +1,33 @@
+{
+  "Name": "Dataset on gait analysis of parkinsonian subjects: effect of Nordic walking",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Rosanna Maria Viglialoro",
+    "Antonia Centrone",
+    "Lorenza Mattei"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "All participants provided informed consent under Italian law. The study protocol adhered to the principles of the Declaration of Helsinki, and it was approved by the bioethics committee (Number 58/2024) of the University of Pisa."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-025-06209-9"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.6084/m9.figshare.29371769.v1",
+      "DOI": "10.6084/m9.figshare.29371769.v1",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

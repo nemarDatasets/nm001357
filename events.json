@@ -1,0 +1,20 @@
+{
+  "onset": {
+    "Description": "Gait trial onset relative to start of recording",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Recorded barefoot straight-path walking trial duration",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "trial_type": {
+    "Description": "Instrumented barefoot level-ground walking assessment condition",
+    "Levels": {
+      "walking_pre": "Pre-intervention baseline barefoot 6 m straight-path walking trial (ON antiparkinsonian medication)",
+      "walking_post": "Post-12-week-intervention barefoot 6 m straight-path walking trial (ON antiparkinsonian medication)"
+    },
+    "LongName": "Event category"
+  }
+}

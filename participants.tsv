@@ -1,0 +1,25 @@
+participant_id	species	group	age	sex	body_mass_kg	height_m
+sub-01	homo sapiens	nordic_walking	67	M	85.0	1.72
+sub-02	homo sapiens	nordic_walking	78	M	79.0	1.76
+sub-03	homo sapiens	nordic_walking	78	M	75.0	1.69
+sub-04	homo sapiens	nordic_walking	63	F	91.0	1.65
+sub-05	homo sapiens	nordic_walking	67	F	64.0	1.63
+sub-06	homo sapiens	nordic_walking	71	M	58.0	1.72
+sub-07	homo sapiens	nordic_walking	78	M	66.0	1.67
+sub-08	homo sapiens	nordic_walking	85	M	69.0	1.66
+sub-09	homo sapiens	nordic_walking	73	M	86.0	1.79
+sub-10	homo sapiens	nordic_walking	69	M	86.0	1.75
+sub-11	homo sapiens	nordic_walking	72	M	73.0	1.61
+sub-12	homo sapiens	nordic_walking	78	M	78.0	1.68
+sub-13	homo sapiens	nordic_walking	74	M	79.0	1.66
+sub-14	homo sapiens	nordic_walking	78	M	74.0	1.75
+sub-15	homo sapiens	adapted_physical_activity	82	M	82.0	1.67
+sub-16	homo sapiens	adapted_physical_activity	63	M	73.0	1.62
+sub-17	homo sapiens	adapted_physical_activity	83	M	68.0	1.60
+sub-18	homo sapiens	adapted_physical_activity	66	M	76.0	1.60
+sub-19	homo sapiens	adapted_physical_activity	80	F	47.0	1.51
+sub-20	homo sapiens	adapted_physical_activity	75	M	58.0	1.60
+sub-21	homo sapiens	adapted_physical_activity	85	F	58.0	1.58
+sub-22	homo sapiens	adapted_physical_activity	78	M	76.0	1.70
+sub-23	homo sapiens	adapted_physical_activity	80	F	82.0	1.82
+sub-24	homo sapiens	adapted_physical_activity	75	M	104.0	1.75

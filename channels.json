@@ -1,0 +1,8 @@
+{
+  "reference": {
+    "Description": "Bipolar wireless surface EMG electrode reference"
+  },
+  "target_muscle": {
+    "Description": "Target trunk, hip, thigh, or lower-leg muscle"
+  }
+}

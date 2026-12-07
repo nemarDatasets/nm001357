@@ -1,0 +1,31 @@
+{
+  "species": {
+    "Description": "Binomial species name of participant"
+  },
+  "group": {
+    "Description": "12-week rehabilitation intervention group in Viglialoro et al. (2025, Scientific Data)",
+    "Levels": {
+      "nordic_walking": "Parkinson's disease Study Group completing 12-week Nordic Walking intervention (90 min twice weekly)",
+      "adapted_physical_activity": "Parkinson's disease Control Group completing 12-week Adapted Physical Activity program (60 min 2-3 times weekly)"
+    }
+  },
+  "age": {
+    "Description": "Participant age at enrollment",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Biological sex of participant",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "body_mass_kg": {
+    "Description": "Participant body mass",
+    "Units": "kg"
+  },
+  "height_m": {
+    "Description": "Participant standing height",
+    "Units": "m"
+  }
+}

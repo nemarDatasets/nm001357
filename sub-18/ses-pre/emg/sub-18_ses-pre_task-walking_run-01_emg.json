@@ -1,0 +1,23 @@
+{
+  "TaskName": "walking",
+  "Manufacturer": "Cometa",
+  "PowerLineFrequency": 50.0,
+  "SamplingFrequency": 2000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 4.0,
+  "RecordingType": "continuous",
+  "EMGReference": "bipolar",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "16-channel bilateral wireless surface EMG (Cometa) positioned by a physiatrist over Lumbar Erector Spinae (LES), External Oblique (EO), Gluteus Medius (GMED), Rectus Femoris (RF), Biceps Femoris (BF), Tibialis Anterior (TA), Lateral Gastrocnemius (LG), and Soleus (SOL) (Viglialoro et al., 2025, Scientific Data Table 4).",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 16,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Barefoot 6 m straight-path level walking trial 1/3 (pre-intervention session, ON antiparkinsonian medication).",
+  "ManufacturersModelName": "16-channel Cometa Wireless sEMG System (integrated with Vicon Nexus 2.16.1)",
+  "InstitutionName": "University Centre for Rehabilitation and Sports Medicine, University of Pisa",
+  "HardwareFilters": "n/a"
+}
