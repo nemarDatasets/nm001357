@@ -1,7 +1,7 @@
 name	type	units	sampling_frequency	low_cutoff	high_cutoff	reference	target_muscle	description	status	status_description
 LESL	EMG	uV	2000	n/a	n/a	BipolarCometa	Left lumbar erector spinae	Left lumbar erector spinae bipolar wireless sEMG (Cometa, 2000 Hz)	good	n/a
 LESR	EMG	uV	2000	n/a	n/a	BipolarCometa	Right lumbar erector spinae	Right lumbar erector spinae bipolar wireless sEMG (Cometa, 2000 Hz)	good	n/a
-EOL	EMG	uV	2000	n/a	n/a	BipolarCometa	Left external oblique	Left external oblique bipolar wireless sEMG (Cometa, 2000 Hz)	bad	Missing/disconnected wireless Cometa probe in this trial (zeroed flatline)
+EOL	EMG	uV	2000	n/a	n/a	BipolarCometa	Left external oblique	Left external oblique bipolar wireless sEMG (Cometa, 2000 Hz)	bad	Whole-trial constant in upstream *_EMG.csv export; set to 0 uV in BDF
 EOR	EMG	uV	2000	n/a	n/a	BipolarCometa	Right external oblique	Right external oblique bipolar wireless sEMG (Cometa, 2000 Hz)	good	n/a
 GMEDL	EMG	uV	2000	n/a	n/a	BipolarCometa	Left gluteus medius	Left gluteus medius bipolar wireless sEMG (Cometa, 2000 Hz)	good	n/a
 GMEDR	EMG	uV	2000	n/a	n/a	BipolarCometa	Right gluteus medius	Right gluteus medius bipolar wireless sEMG (Cometa, 2000 Hz)	good	n/a
@@ -11,7 +11,7 @@ BFL	EMG	uV	2000	n/a	n/a	BipolarCometa	Left biceps femoris	Left biceps femoris bi
 BFR	EMG	uV	2000	n/a	n/a	BipolarCometa	Right biceps femoris	Right biceps femoris bipolar wireless sEMG (Cometa, 2000 Hz)	good	n/a
 TAL	EMG	uV	2000	n/a	n/a	BipolarCometa	Left tibialis anterior	Left tibialis anterior bipolar wireless sEMG (Cometa, 2000 Hz)	good	n/a
 TAR	EMG	uV	2000	n/a	n/a	BipolarCometa	Right tibialis anterior	Right tibialis anterior bipolar wireless sEMG (Cometa, 2000 Hz)	good	n/a
-LGL	EMG	uV	2000	n/a	n/a	BipolarCometa	Left lateral gastrocnemius	Left lateral gastrocnemius bipolar wireless sEMG (Cometa, 2000 Hz)	bad	Missing/disconnected wireless Cometa probe in this trial (zeroed flatline)
+LGL	EMG	uV	2000	n/a	n/a	BipolarCometa	Left lateral gastrocnemius	Left lateral gastrocnemius bipolar wireless sEMG (Cometa, 2000 Hz)	bad	Whole-trial constant in upstream *_EMG.csv export; set to 0 uV in BDF
 LGR	EMG	uV	2000	n/a	n/a	BipolarCometa	Right lateral gastrocnemius	Right lateral gastrocnemius bipolar wireless sEMG (Cometa, 2000 Hz)	good	n/a
 SOLL	EMG	uV	2000	n/a	n/a	BipolarCometa	Left soleus	Left soleus bipolar wireless sEMG (Cometa, 2000 Hz)	good	n/a
 SOLR	EMG	uV	2000	n/a	n/a	BipolarCometa	Right soleus	Right soleus bipolar wireless sEMG (Cometa, 2000 Hz)	good	n/a

@@ -6,7 +6,7 @@ EOR	EMG	uV	2000	n/a	n/a	BipolarCometa	Right external oblique	Right external obli
 GMEDL	EMG	uV	2000	n/a	n/a	BipolarCometa	Left gluteus medius	Left gluteus medius bipolar wireless sEMG (Cometa, 2000 Hz)	good	n/a
 GMEDR	EMG	uV	2000	n/a	n/a	BipolarCometa	Right gluteus medius	Right gluteus medius bipolar wireless sEMG (Cometa, 2000 Hz)	good	n/a
 RFL	EMG	uV	2000	n/a	n/a	BipolarCometa	Left rectus femoris	Left rectus femoris bipolar wireless sEMG (Cometa, 2000 Hz)	good	n/a
-RFR	EMG	uV	2000	n/a	n/a	BipolarCometa	Right rectus femoris	Right rectus femoris bipolar wireless sEMG (Cometa, 2000 Hz)	bad	Missing/disconnected wireless Cometa probe in this trial (zeroed flatline)
+RFR	EMG	uV	2000	n/a	n/a	BipolarCometa	Right rectus femoris	Right rectus femoris bipolar wireless sEMG (Cometa, 2000 Hz)	bad	Whole-trial constant in upstream *_EMG.csv export; set to 0 uV in BDF
 BFL	EMG	uV	2000	n/a	n/a	BipolarCometa	Left biceps femoris	Left biceps femoris bipolar wireless sEMG (Cometa, 2000 Hz)	good	n/a
 BFR	EMG	uV	2000	n/a	n/a	BipolarCometa	Right biceps femoris	Right biceps femoris bipolar wireless sEMG (Cometa, 2000 Hz)	good	n/a
 TAL	EMG	uV	2000	n/a	n/a	BipolarCometa	Left tibialis anterior	Left tibialis anterior bipolar wireless sEMG (Cometa, 2000 Hz)	good	n/a

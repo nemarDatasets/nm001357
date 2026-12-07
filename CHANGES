@@ -1,2 +1,5 @@
+1.0.1 2026-12-07
+  - Corrected the flatline-channel documentation to match the upstream *_EMG.csv exports and the deposited BDF: whole-trial constant channels (marked bad in *_channels.tsv) were set to 0 uV in the BDF; brief floor samples in otherwise varying channels were retained as exported and remain good. Corrected the upstream quality-report filename to Data_Quality_Report (1).xlsx. No BDF recordings or values were changed.
+
 1.0.0 2026-12-07
   - Initial BIDS-EMG 24-bit BDF conversion of all raw 2,000 Hz 16-channel bilateral Cometa wireless sEMG walking trials across all 24 patients with Parkinson's disease (pre- and post-intervention) from Figshare dataset 29371769 (v1).
