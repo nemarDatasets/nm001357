@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset on gait analysis of parkinsonian subjects: effect of Nordic walking",
-  "description": "This dataset contains continuous 16-channel bilateral surface electromyography recorded at 2,000 Hz during barefoot 6-meter level walking in 24 patients with Parkinson's disease (Hoehn & Yahr stages 1-3). Recordings were acquired before and after a 12-week rehabilitation program, comparing Nordic Walking (Study Group) with Adapted Physical Activity (Control Group). Data were converted to BIDS-EMG format from a figshare release, with whole-trial constant channels flagged as bad.",
-  "methods_description": "Wireless surface EMG (Cometa system, 2,000 Hz) was recorded from 16 bilateral muscles (lumbar erector spinae, external oblique, gluteus medius, rectus femoris, biceps femoris, tibialis anterior, lateral gastrocnemius, soleus) during up to three barefoot walking trials per session, ON antiparkinsonian medication, before and after a 12-week program. Raw waveforms were converted to 24-bit BDF files, and whole-trial constant channels were set to 0 uV and marked bad in channels.tsv.",
+  "description": "This dataset contains unfiltered continuous 16-channel bilateral surface electromyography recorded during barefoot level walking in 24 patients with Parkinson's disease (Hoehn & Yahr stages 1-3). Recordings were acquired before and after a 12-week rehabilitation program, comparing Nordic walking with adapted physical activity as a control. The data are converted to BIDS-EMG from a figshare deposit and accompany a Scientific Data descriptor.",
+  "methods_description": "Sixteen bilateral muscles (lumbar erector spinae, external oblique, gluteus medius, rectus femoris, biceps femoris, tibialis anterior, lateral gastrocnemius, soleus) were recorded with a Cometa wireless system at 2,000 Hz during barefoot 6-meter straight-path walking while ON antiparkinsonian medication. Up to three trials were collected per session, before and after the 12-week program. Raw EMG was converted to 24-bit BDF; whole-trial constant channels were set to 0 uV and marked bad.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,15 +23,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
-      "term": "Gait",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+      "term": "gait analysis"
     },
     {
       "term": "Nordic walking"
     },
     {
-      "term": "Rehabilitation"
+      "term": "rehabilitation"
     },
     {
       "term": "EMG"
@@ -72,7 +70,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "0eb45e828713de6d25b6241bdba5c596f15f8c2eca0a2b54f541f96b349c5c5d"
+  "source_hash": "a60b390a971016bc7fbd9c20e94b21c41a9bf208531e285e50bab7e37a1eb7fc"
 }
