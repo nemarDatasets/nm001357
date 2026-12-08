@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001357-blue)](https://doi.org/10.82901/nemar.nm001357)
+
 # Dataset on gait analysis of parkinsonian subjects: effect of Nordic walking
 
 ## Overview
